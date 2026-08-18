@@ -1,0 +1,5 @@
+<div class="dices">
+  @for (die of dice(); track $index) {
+    <app-dice [die]="die" (holdToggled)="holdToggled.emit($index)"/>
+  }
+</div>

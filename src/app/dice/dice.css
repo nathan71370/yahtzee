@@ -1,0 +1,14 @@
+.dice {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  --dice-border: #ccc;
+  border: 2px solid var(--dice-border);
+}
+
+.dice.held {
+  --dice-border: #007bff;
+  box-shadow: 0 0 5px #007bff;
+}
