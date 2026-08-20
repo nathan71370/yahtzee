@@ -1,5 +1,8 @@
+<div class="score">
+  <app-score-card [scoreCard]="scoreCard()" (scoreSelected)="scoreSelected.emit($event)" />
+</div>
 <div class="dices">
   @for (die of dice(); track $index) {
-    <app-dice [die]="die" (holdToggled)="holdToggled.emit($index)"/>
+    <app-dice [die]="die" (holdToggled)="holdToggled.emit($index)" />
   }
 </div>

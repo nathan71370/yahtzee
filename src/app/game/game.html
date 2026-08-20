@@ -1,2 +1,3 @@
-<app-board [dice]="dice()" (holdToggled)="holdToggled($event)"/>
+<app-board [dice]="dice()" [scoreCard]="scoreCard()" (holdToggled)="holdToggled($event)"
+           (scoreSelected)="scoreSelected($event)" />
 <button (click)="rollDice()" [hidden]="rollLeft <= 0">Roll dice</button>

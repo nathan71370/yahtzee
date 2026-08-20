@@ -1,1 +1,63 @@
-<p>score-card works!</p>
+<div class="score-card">
+  <h2>Score Card</h2>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Ones)">
+    <span>Ones:</span>
+    <span>{{ scoreCard().ones }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Twos)">
+    <span>Twos:</span>
+    <span>{{ scoreCard().twos }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Threes)">
+    <span>Threes:</span>
+    <span>{{ scoreCard().threes }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Fours)">
+    <span>Fours:</span>
+    <span>{{ scoreCard().fours }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Fives)">
+    <span>Fives:</span>
+    <span>{{ scoreCard().fives }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Sixes)">
+    <span>Sixes:</span>
+    <span>{{ scoreCard().sixes }}</span>
+  </div>
+  <div class="score-row">
+    <span>Bonus:</span>
+    <span>{{ scoreCard().bonus }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.ThreeOfAKind)">
+    <span>Three of a Kind:</span>
+    <span>{{ scoreCard().threeOfAKind }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.FourOfAKind)">
+    <span>Four of a Kind:</span>
+    <span>{{ scoreCard().fourOfAKind }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.FullHouse)">
+    <span>Full House:</span>
+    <span>{{ scoreCard().fullHouse }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.SmallStraight)">
+    <span>Small Straight:</span>
+    <span>{{ scoreCard().smallStraight }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.LargeStraight)">
+    <span>Large Straight:</span>
+    <span>{{ scoreCard().largeStraight }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Yahtzee)">
+    <span>Yahtzee:</span>
+    <span>{{ scoreCard().yahtzee }}</span>
+  </div>
+  <div class="score-row" (click)="scoreSelected.emit(ScoreCardCategory.Chance)">
+    <span>Chance:</span>
+    <span>{{ scoreCard().chance }}</span>
+  </div>
+  <div class="score-row">
+    <span>Total:</span>
+    <span>{{ getTotalScore() }}</span>
+  </div>
+</div>

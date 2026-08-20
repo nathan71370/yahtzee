@@ -1,4 +1,4 @@
 export interface DiceState {
-  value: number;
+  value?: number;
   held: boolean;
 }
